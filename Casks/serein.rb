@@ -1,6 +1,6 @@
 cask "serein" do
-  version "1.0.0-nightly.20261129.108"
-  sha256 "6e3c8ea5f6a9e9b284a9978b6e95a70d774f5c857afcc8f3385567b74bc02f29"
+  version "1.0.0-nightly.20261201.111"
+  sha256 "fd0f06da85df36cc7523f35bb44d141ce7fca562e7766dcc63245b781bd8abc2"
 
   url "https://github.com/ViceVerse-cz/Serein/releases/download/v#{version}/serein-v#{version}-macOS-ARM64.zip"
   name "Serein"
