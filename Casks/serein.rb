@@ -1,9 +1,9 @@
 cask "serein" do
   arch arm: "ARM64", intel: "X64"
 
-  version "1.0.0-nightly.20261213.129"
-  sha256 arm:   "4b0ee8a62b577ab54fdd554beea1a2e931b4a46c7d8da237d371e96c4fc30bc3",
-         intel: "32f7f3fb49f8e5d3e415198626bb30ce4d3232ae64ed16254e9689207f523e52"
+  version "1.0.0-nightly.20261215.131"
+  sha256 arm:   "f1a971781cc1ec5f35dda38b8e092381298dd17ec44c44fefdecad6321840276",
+         intel: "39d08948aeda2480c189e7124f46a22d81fee23304c64039caad9481b0e543bf"
 
   url "https://github.com/ViceVerse-cz/Serein/releases/download/v#{version}/serein-v#{version}-macOS-#{arch}.zip"
   name "Serein"
